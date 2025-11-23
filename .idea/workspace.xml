@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e4a599d9-f4a7-4a86-94f9-f84b753936f4" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/PythonProject.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/I'pacini_choreography.mp4" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/aima/agents.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/aima/csp.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/aima/logic.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/aima/planning.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/aima/probability.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/aima/search.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/aima/utils.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/moves/Arabesque.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/moves/BothSidesToChest.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/moves/Bow.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/moves/Confused.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/moves/Crouch.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/moves/FullFlower.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/moves/HandsToChest.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/moves/HandsToMouth.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/moves/Hello.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/moves/LFlower.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/moves/LSideToChestShort.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/moves/RFlower.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/moves/RSideToChestShort.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/moves/StandInit.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/planning_choreography.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/play_music.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="35q0hBVliUwEZgyEntq2JK3m67U" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.Lucy che balla.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/jacopomauro/NAOPlanningChallenge/2021-2022/PythonProject&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/moves" />
+      <recent name="$PROJECT_DIR$/music" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="Lucy che balla" type="PythonConfigurationType" factoryName="Python">
+      <module name="PythonProject" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+        <env name="PYTHONPATH" value="$USER_HOME$/Downloads/naoqi-sdk-2.8.5.10-mac64/lib/python2.7/site-packages" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="Python 3.7 (PythonProject)" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/planning_choreography.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-8753aad8314d-d902c0275401-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-252.25557.178" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e4a599d9-f4a7-4a86-94f9-f84b753936f4" name="Changes" comment="" />
+      <created>1763822410710</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1763822410710</updated>
+    </task>
+    <servers />
+  </component>
+</project>
